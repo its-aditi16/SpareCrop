@@ -1,0 +1,34 @@
+{
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "tensorrt": "11.5.0.63",
+  "python": "3.13.18",
+  "timed": "one 1024 x 1024 photo, batch 1, GPU to GPU, 300 runs after 50 warm-up runs",
+  "speed": {
+    "PyTorch FP32": {
+      "mean ms": 67.51,
+      "median ms": 67.25,
+      "95th percentile ms": 69.97,
+      "photos per second": 14.8
+    },
+    "PyTorch FP16": {
+      "mean ms": 33.85,
+      "median ms": 33.85,
+      "95th percentile ms": 34.23,
+      "photos per second": 29.5
+    },
+    "TensorRT FP32": {
+      "mean ms": 52.55,
+      "median ms": 52.54,
+      "95th percentile ms": 53.63,
+      "photos per second": 19.0
+    },
+    "TensorRT FP16": {
+      "mean ms": 13.35,
+      "median ms": 13.32,
+      "95th percentile ms": 13.49,
+      "photos per second": 74.9
+    }
+  }
+}

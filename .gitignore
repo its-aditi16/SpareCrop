@@ -1,0 +1,5 @@
+data/
+colab/*.zip
+__pycache__/
+.pytest_cache/
+SpareCrop_SPEC.md

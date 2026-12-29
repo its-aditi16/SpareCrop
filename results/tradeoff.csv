@@ -1,0 +1,43 @@
+crop_limit,crops lost %,weeds treated %,spray saved %,unsure %,method
+0.000,0.000,4.840,99.894,1.511,SpareCrop
+0.050,0.154,35.762,99.247,0.864,SpareCrop
+0.100,0.756,40.499,99.157,0.774,SpareCrop
+0.150,1.126,43.199,99.095,0.712,SpareCrop
+0.200,1.419,45.135,99.062,0.679,SpareCrop
+0.250,1.651,46.765,99.036,0.653,SpareCrop
+0.300,1.851,48.013,99.015,0.632,SpareCrop
+0.350,1.990,49.210,98.997,0.614,SpareCrop
+0.400,2.129,50.127,98.978,0.595,SpareCrop
+0.450,2.206,50.942,98.968,0.585,SpareCrop
+0.500,2.268,51.758,98.956,0.573,SpareCrop
+0.550,2.299,52.267,98.947,0.563,SpareCrop
+0.600,2.391,52.725,98.937,0.554,SpareCrop
+0.650,2.438,53.057,98.931,0.548,SpareCrop
+0.700,2.499,53.388,98.921,0.538,SpareCrop
+0.750,2.592,53.719,98.914,0.530,SpareCrop
+0.800,2.654,54.203,98.900,0.517,SpareCrop
+0.850,2.715,54.457,98.892,0.509,SpareCrop
+0.900,2.731,54.992,98.877,0.494,SpareCrop
+0.950,2.869,55.476,98.861,0.478,SpareCrop
+1.000,5.384,77.560,98.383,0.000,SpareCrop
+0.000,0.000,14.417,99.602,1.219,SpareCrop without drift margin
+0.050,0.540,52.369,98.870,0.487,SpareCrop without drift margin
+0.100,1.157,57.896,98.776,0.393,SpareCrop without drift margin
+0.150,1.728,61.207,98.719,0.336,SpareCrop without drift margin
+0.200,1.990,62.761,98.691,0.308,SpareCrop without drift margin
+0.250,2.283,64.493,98.668,0.285,SpareCrop without drift margin
+0.300,2.499,65.767,98.650,0.266,SpareCrop without drift margin
+0.350,2.623,66.480,98.637,0.254,SpareCrop without drift margin
+0.400,2.792,67.219,98.623,0.240,SpareCrop without drift margin
+0.450,2.931,67.906,98.613,0.230,SpareCrop without drift margin
+0.500,2.993,68.543,98.604,0.221,SpareCrop without drift margin
+0.550,3.055,68.900,98.597,0.214,SpareCrop without drift margin
+0.600,3.116,69.256,98.589,0.206,SpareCrop without drift margin
+0.650,3.178,69.613,98.583,0.200,SpareCrop without drift margin
+0.700,3.193,69.817,98.578,0.195,SpareCrop without drift margin
+0.750,3.301,70.097,98.570,0.187,SpareCrop without drift margin
+0.800,3.440,70.275,98.560,0.177,SpareCrop without drift margin
+0.850,3.548,70.861,98.552,0.168,SpareCrop without drift margin
+0.900,3.687,71.319,98.540,0.156,SpareCrop without drift margin
+0.950,3.764,72.160,98.524,0.140,SpareCrop without drift margin
+1.000,5.384,77.560,98.383,0.000,SpareCrop without drift margin

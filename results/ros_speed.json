@@ -1,0 +1,20 @@
+{
+  "computer": "12th Gen Intel Core i5-1235U laptop CPU, Ubuntu 24.04 in WSL, ROS 2 Jazzy, ONNX Runtime FP32",
+  "photos": 57,
+  "model_ms": {
+    "mean": 2438.4,
+    "median": 2308.3,
+    "slowest": 5090.8
+  },
+  "decide_ms": {
+    "mean": 34.6,
+    "median": 35.3,
+    "slowest": 61.4
+  },
+  "round_trip_ms": {
+    "mean": 2567.5,
+    "median": 2448.9,
+    "slowest": 5243.2
+  },
+  "photos per second": 0.39
+}

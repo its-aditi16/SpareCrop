@@ -1,0 +1,20 @@
+{
+  "target: crops lost %": 1.0,
+  "calibration images": 229,
+  "chosen": {
+    "SpareCrop without drift margin": {
+      "crop_limit": 0.0,
+      "crops lost %": 0.0,
+      "weeds treated %": 11.565739225313694,
+      "spray saved %": 99.53133528930131,
+      "unsure %": 1.5403247816593886
+    },
+    "SpareCrop": {
+      "crop_limit": 0.05,
+      "crops lost %": 0.6981740064446831,
+      "weeds treated %": 31.587561374795417,
+      "spray saved %": 99.07972843886463,
+      "unsure %": 1.0887179312227073
+    }
+  }
+}

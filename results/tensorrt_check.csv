@@ -1,0 +1,3 @@
+model,crop_limit,crops_hit,crops lost %,weeds treated %,spray saved %,unsure %,cells with another decision,cells
+PyTorch FP32,0.050,10,0.154,35.762,99.247,0.864,0,790528
+TensorRT FP16,0.050,10,0.154,35.711,99.248,0.865,11,790528

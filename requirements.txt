@@ -1,0 +1,12 @@
+numpy
+pillow
+matplotlib
+pandas
+pyyaml
+pytest
+torch
+torchvision
+transformers
+onnx
+onnxscript
+onnxruntime

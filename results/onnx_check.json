@@ -1,0 +1,19 @@
+{
+  "compared": "20 calibration photos, PyTorch FP32 against ONNX Runtime, both on CPU",
+  "fp32": {
+    "largest probability difference": 5.4836273193359375e-06,
+    "pixels with another class": 1,
+    "pixels": 20971520,
+    "cells with another decision": 0,
+    "cells": 20480,
+    "onnx size MB": 16.2
+  },
+  "fp16": {
+    "largest probability difference": 0.004801630973815918,
+    "pixels with another class": 165,
+    "pixels": 20971520,
+    "cells with another decision": 0,
+    "cells": 20480,
+    "onnx size MB": 8.8
+  }
+}

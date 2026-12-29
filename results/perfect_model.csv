@@ -1,0 +1,3 @@
+method,crop_limit,crops lost %,weeds treated %,spray saved %,unsure %
+SpareCrop,0.200,0.015,62.914,98.866,0.607
+SpareCrop without drift margin,0.200,0.015,82.196,98.507,0.249

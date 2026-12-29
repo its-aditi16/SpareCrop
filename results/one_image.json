@@ -1,0 +1,27 @@
+{
+  "image": "train/06-05_00129_P0037820.png",
+  "model": "true labels (perfect model)",
+  "settings": {
+    "cell": 32,
+    "weed_min": 0.05,
+    "crop_limit": 0.2,
+    "margin": 1,
+    "crop_hit": 0.1,
+    "weed_hit": 0.5
+  },
+  "counts": {
+    "cells": 1024,
+    "sprayed": 59,
+    "unsure": 60,
+    "crops": 10,
+    "crops_hit": 0,
+    "weeds": 16,
+    "weeds_hit": 6
+  },
+  "summary": {
+    "crops lost %": 0.0,
+    "weeds treated %": 37.5,
+    "spray saved %": 94.23828125,
+    "unsure %": 5.859375
+  }
+}

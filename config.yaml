@@ -1,0 +1,32 @@
+# Kept outside OneDrive so large files are not uploaded. "~" is your user folder.
+data_root: ~/datasets/PhenoBench/PhenoBench
+model_dir: ~/datasets/PhenoBench/models/segformer_b0
+predictions_dir: ~/datasets/PhenoBench/predictions/segformer_b0
+
+# How a decision is made. These values are assumptions, not farming facts.
+decide:
+  cell: 32          # pixels per side of one nozzle cell
+  weed_min: 0.05    # share of a cell that must be weed before it counts
+  crop_limit: 0.2   # used by 01_one_image.py only; Milestone 2 chooses it from calibration images
+  margin: 1         # neighbouring cells checked for crops, because spray drifts
+
+# How the result is counted. Also assumptions.
+score:
+  crop_hit: 0.10    # a crop is lost if this share of it is sprayed
+  weed_hit: 0.50    # a weed is treated if this share of it is sprayed
+
+max_crops_lost: 1.0 # safety target, in percent of crops
+
+# One strip of field, photographed on all three dates, is held out for calibration.
+# Images from linked_groups that show any of the same plants are dropped from training.
+split:
+  calibration_groups: [05-15/P0030688, 05-26/P0034018, 06-05/P0037820]
+  linked_groups: [06-05/P0037989]
+
+train:
+  base_model: nvidia/mit-b0   # SegFormer-B0 encoder, pretrained on ImageNet
+  epochs: 40
+  batch_size: 8
+  crop_size: 512
+  learning_rate: 0.00006      # the new decoder head uses 10 times this
+  seed: 0

@@ -1,0 +1,5 @@
+method,crop_limit,crops lost %,weeds treated %,spray saved %,unsure %,crops,weeds
+Blanket,,100.00,100.00,0.00,0.00,6482,3926
+Naive,1.00,5.38,77.56,98.38,0.00,6482,3926
+SpareCrop without drift margin,0.00,0.00,14.42,99.60,1.22,6482,3926
+SpareCrop,0.05,0.15,35.76,99.25,0.86,6482,3926
